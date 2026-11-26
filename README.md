@@ -9,3 +9,6 @@ Los repositorios para el exámen
   - Misma Tierra - https://github.com/antoace67/Misma-tierra-
 
   - PESCA - https://github.com/antoace67/pesca-tacto-
+
+# Discord
+https://discord.com/channels/1259953568446808144/1537491535191343235
