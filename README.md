@@ -1,5 +1,7 @@
 # Bitacora-DPPI
-Bitácora con apuntes de cada clase.
+Bitácora con apuntes de cada clase. La bitácora la tengo en un documento de google porque me perdí un poco en pasarla acá.
+https://docs.google.com/document/d/1AOB3JDUkW5rWj7zzRrgc5D6Wp0NjoB0yk7V1j9mtvXE/edit?usp=sharing
+
 Los repositorios para el exámen
 
   - GESTOS - https://github.com/antoace67/gestos-justin-
